@@ -8,5 +8,5 @@
 ## Páginas dos filmes
 * IconButton: um botão com ícone de uma seta para a esquerda, que retorna para a página principal.
 * ScrollBar
-* 
+* CarouselView: uma galeria com imagens do filme. Possui um controlador, uma lista de filhos, que são as imagens do filme e uma largura para elas.
 
