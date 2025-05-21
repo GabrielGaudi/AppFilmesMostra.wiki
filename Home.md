@@ -1,3 +1,4 @@
 Welcome to the AppFilmesMostra wiki!
 
-# Imagens do protótipo
+# Aplicação
+O aplicativo possui três páginas separadas, todas contém uma barra de navegação horizontal na parte inferior, com botões que aparecem como ícones de um livro, uma casa e uma estrela. Todas também têm uma barra de rolagem no lado direito. O botão de casa, ao ser apertado, leva para a página principal, onde cartazes de cada um dos filmes estão dispostos verticalmente, um abaixo do outro e em um formato achatado. No topo fica uma barra de pesquisa, onde o usuário pode buscar por alguma informação contida nas outras páginas. O botão estrela carrega a página explicando as referências utilizadas no jogo. No topo dela, fica o mesmo botão de seta que retorna para a página principal.
