@@ -12,7 +12,19 @@ Criação da pasta assets e de subpastas nela para armazenar as imagens, de acor
 Dentro de 'pubspec.yaml', adiciona-se uma dependência para o uso do pacote do Flutter 'Staggered grid view', com o Widget 'MasonryGridView.builder'.
 Em 'flutter', inserimos todos os arquivos de fora que serão utilizados, como a pasta 'assets' e suas subpastas contendo as imagens e as fontes, pelo nome da família de fonte.
 
-## 1.4. Método 'main' e classes das páginas
+## 1.4. Imports
+(Exemplo na página Galeria)
+```dart
+import 'package:flutter/material.dart';
+import 'referencias.dart';
+import 'package:flutter_staggered_grid_view/flutter_staggered_grid_view.dart';
+import 'menu_filmes.dart';
+import 'main.dart';
+```
+Criam um acesso para o arquivo mencionado na página.
+Permitem com que os botões e NavigationBar acessem as classes das outras páginas para carregá-las e adicioná-las à [rota de páginas](https://github.com/GabrielGaudi/AppFilmesMostra/wiki/Desenvolvimento/_edit#32-navigatorpush).
+
+## 1.5. Método main e criação de classe
 
 
 # 2. Métodos Próprios
@@ -82,4 +94,19 @@ Navigator.pop(context);
 A rota criada pelo 'Navigator.push' guarda todas as páginas acessadas, em ordem, até a página de início. Esse método retorna para a última página dessa rota, anterior à atual.
 
 # 4. Classes/construtores
-## 4.1. 
+## 4.1. ScrollBar
+```dart
+final ScrollController scrollController = ScrollController();
+  return Scaffold(
+      
+    body: Scrollbar(
+      controller: scrollController,
+      thumbVisibility: true,
+      interactive: true,
+      trackVisibility: true,
+      child: ListView(/*conteúdo da página*/),
+      ),
+)
+```
+Antes da scrollbar, é declarado o seu controlador, aqui, um 'ScrollController' básico, sem configuração personalizada.
+Dentro do body, entra a 'ScrollBar', envolvendo todo o conteúdo da página, fora a AppBar e a NavigationBar, pois elas são fixas e não arrastam com o resto. Na ScrollBar, atribuímos o controlador básico já criado. A propriedade thumbVisibility define se a barra cinza fica visível sempre ou não.
