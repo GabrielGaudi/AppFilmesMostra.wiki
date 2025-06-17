@@ -142,20 +142,21 @@ Barra com o título 'Filmes' e um botão para voltar à página anterior.
 ### GridView.count
 ```dart
         child: GridView.count(
-            primary: false,
             crossAxisSpacing: 10,
             crossAxisCount: 2,
           children: [ /*botões*/
           ],
         ),
 ```
+- crossAxisSpacing: determina o espaçamento entre items da direção contrária da página (no caso, horizontal)
+- crossAxisCount: quantos items ficam na direção contrária (no caso, horizontal)
 
 
+## 2.4. Páginas individuais dos filmes- 
+- AppBar/IconButton: 
+Botão na barra fixa superior para voltar à página anterior.
 
-## 2.4. Páginas individuais dos filmes
-* IconButton: um botão com ícone de uma seta para a esquerda, que retorna para a página principal.
-* CarouselView: uma galeria com imagens do filme. Possui um controlador (que funciona do modo padrão caso não receba atributos), uma lista de filhos, que são as imagens do filme e uma largura para elas.
-* GridView.builder: organiza as imagens e o texto do elenco do filme com uma grade. Recebe uma lista com os elementos contidos, a quantidade de elementos por linha e o espaçamento entre eles.
+### GridView.builder: organiza as imagens e o texto do elenco do filme com uma grade. Recebe uma lista com os elementos contidos, a quantidade de elementos por linha e o espaçamento entre eles.
 ```dart
          GridView.builder(
            scrollDirection: Axis.vertical,
@@ -180,15 +181,18 @@ Barra com o título 'Filmes' e um botão para voltar à página anterior.
                    child: Text(item['name']!, style: TextStyle(fontFamily: "Caudex", fontSize: 22), 
                  ),
                  ),
-                 Spacer(flex: 2),
-                 
+
                ],
              );
            },
          ),
 ```
 - scrollDirection: a direção para qual a tela é expandida e a scrollbar vai para.
-- shrinkWrap: define
+- shrinkWrap: faz o tamanho do GridView se encaixar com os elementos filhos. Impede que o tamanho da grade se torne infinito.
+- gridDelegate: SliverGridDelegateWithFixedCrossAxisCount; define a quantidade de itens no eixo oposto (horizontal) da navegação pelo atributo crossAxisCount
+- childAspectRatio: define a razão entre a largura e altura da 'caixa' que cada elemento filho ocupa na grade. Usado para impedir vazamento do conteúdo e alinhamento.
+### Align
+Widget que alinha o conteúdo dentro de si com o atributo alignment, aqui usado para centralizar as imagens e ox textos
 
 
 ## 2.5. Página de inspirações
