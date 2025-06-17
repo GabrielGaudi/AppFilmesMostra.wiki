@@ -110,36 +110,3 @@ Envia o usuário para outra página, criando uma rota de navegação pelo 'Mater
 Navigator.pop(context);
 ```
 A rota criada pelo 'Navigator.push' guarda todas as páginas acessadas, em ordem, até a página de início. Esse método retorna para a última página dessa rota, anterior à atual.
-
-# 4. Classes/construtores
-## 4.1. ScrollBar
-```dart
-final ScrollController scrollController = ScrollController();
-  return Scaffold(
-      
-    body: Scrollbar(
-      controller: scrollController,
-      thumbVisibility: true,
-      interactive: true,
-      trackVisibility: true,
-      child: ListView(/*conteúdo da página*/),
-      ),
-)
-```
-Antes da scrollbar, é declarado o seu controlador, aqui, um 'ScrollController' básico, sem configuração personalizada.
-Dentro do body, entra a 'ScrollBar', envolvendo todo o conteúdo da página, fora a AppBar e a NavigationBar, pois elas são fixas e não arrastam com o resto. Na ScrollBar, atribuímos o controlador básico já criado.
--  thumbVisibility: define se a barra cinza fica visível sempre ou não.
--  interactive: define se a barra pode ser arrastada pelo usuário ou é apenas visual
--  trackVisibility: define se a barra mais clara no fundo fica visível.
-
-## 4.2. AppBar
-Barra fixa que fica no topo da página. Aqui, inclui um botão para voltar à página anterior e um título.
-
-## 4.3. TextSpan
-Utilizado para permitir que o texto da AppBar possua 2 linhas
-
-## 4.. Scaffold
-Implementa o design Material na página
-
-## 4.. Listview
-Inserida dentro da scrollbar, permitindo com que o conteúdo ocupe espaço fora da página, que é mostrado ao arrastar.
