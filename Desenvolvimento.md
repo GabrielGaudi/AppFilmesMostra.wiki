@@ -22,7 +22,7 @@ import 'menu_filmes.dart';
 import 'main.dart';
 ```
 Criam um acesso para o arquivo mencionado na página.
-Permitem com que os botões e NavigationBar acessem as classes das outras páginas para carregá-las e adicioná-las à [rota de páginas](https://github.com/GabrielGaudi/AppFilmesMostra/wiki/Desenvolvimento/_edit#32-navigatorpush).
+Permitem com que os botões e NavigationBar acessem as classes das outras páginas para carregá-las e adicioná-las à [rota de páginas](https://github.com/GabrielGaudi/AppFilmesMostra/wiki/Desenvolvimento#32-navigatorpush).
 
 ## 1.5. Método main e criação de classe
 ```dart
