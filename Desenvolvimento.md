@@ -25,7 +25,25 @@ Criam um acesso para o arquivo mencionado na página.
 Permitem com que os botões e NavigationBar acessem as classes das outras páginas para carregá-las e adicioná-las à [rota de páginas](https://github.com/GabrielGaudi/AppFilmesMostra/wiki/Desenvolvimento/_edit#32-navigatorpush).
 
 ## 1.5. Método main e criação de classe
+```dart
+void main() {
+  runApp(const PaginaInicial());
+}
 
+class PaginaInicial extends StatelessWidget {
+  const PaginaInicial({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      home: InicioPagina(),
+    );
+  }
+}
+```
+Dentro do método 'main', o método RunApp renderiza a class/widget da página. Essa classe herda da classe do Flutter 'StatelessWidget', que configura uma página que não se altera dentro do aplicativo.
+A marcação '@override' indica que o conteúdo substituirá os elementos na interface presente(no caso, a interface vazia na criação do app).
+O 'Widget build' cria o elemento, que será adicionado à página, retornando(ou adicionando) um widget com as configuração da interface 'Material', com o parâmetro 'home' definindo que a página presente será a primeira a aparecer e será a primeira na rota de navegação.
 
 # 2. Métodos Próprios
 ## 2.1 _Navegacao(index)
