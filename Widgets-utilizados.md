@@ -193,7 +193,21 @@ Botão na barra fixa superior para voltar à página anterior.
 - childAspectRatio: define a razão entre a largura e altura da 'caixa' que cada elemento filho ocupa na grade. Usado para impedir vazamento do conteúdo e alinhamento.
 ### Align
 Widget que alinha o conteúdo dentro de si com o atributo alignment, aqui usado para centralizar as imagens e ox textos
-
+- itemBuilder: gera, repetidamente, pequenas colunas com uma imagem e o texto do nome do personagem, para que um fique embaixo do outro. Cada coluna ocupa um espaço na grade.
+```dart
+final List<Map<String, String>> elenco = [
+      {'imagem': 'assets/bela_fera_sobre/bela_elenco.png', 'nome': 'Bela'},
+      {'imagem': 'assets/bela_fera_sobre/fera_elenco.png', 'nome': 'Fera'},
+      {'imagem': 'assets/bela_fera_sobre/gaston_elenco.png', 'nome': 'Gaston'},
+      {'imagem': 'assets/bela_fera_sobre/maurice_elenco.png', 'nome': 'Maurice'},
+      {'imagem': 'assets/bela_fera_sobre/lefou_elenco.png', 'nome': 'LeFou'},
+      {'imagem': 'assets/bela_fera_sobre/lumiere_elenco.png', 'nome': 'Lumière'},
+      {'imagem': 'assets/bela_fera_sobre/relogio_elenco.png', 'nome': 'Relógio'},
+      {'imagem': 'assets/bela_fera_sobre/sra_samovar_elenco.png', 'nome': 'Srª Samovar'},
+      {'imagem': 'assets/bela_fera_sobre/chip_elenco.png', 'nome': 'Chip'},
+    ];
+```
+Cada imagem e nome de personagem é guardado em uma lista, com um valor para cada, identificado pelo texto antes dos dois pontos. Quando a coluna é criada
 
 ## 2.5. Página de inspirações
 * IconButton: mesma função usada nas páginas dos filmes.
