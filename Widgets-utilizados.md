@@ -115,7 +115,8 @@ Inserida dentro da scrollbar, permitindo com que o conteúdo ocupe espaço fora 
 * SearchBar: uma barra simples de pesquisa, com um ícone de lupa
 
 ## 2.2. Galeria
-### AppBar/IconButton: barra com o título 'Galeria de imagens' + o nome do filme e um botão para voltar à página anterior.
+### AppBar/IconButton: 
+Barra com o título 'Galeria de imagens' + o nome do filme e um botão para voltar à página anterior.
 ### MasonryGridView.builder
 Funciona como o [GridView.builder](), mas permite com que as imagens tenham tamanhos diferentes e fiquem desalinhadas entre si.
 ```dart
@@ -135,7 +136,8 @@ Funciona como o [GridView.builder](), mas permite com que as imagens tenham tama
 
 
 ## 2.3. Menu dos filmes
-### AppBar/IconButton: barra com o título 'Filmes' e um botão para voltar à página anterior.
+### AppBar/IconButton: 
+Barra com o título 'Filmes' e um botão para voltar à página anterior.
 ### GridView.count
 ```dart
         child: GridView.count(
