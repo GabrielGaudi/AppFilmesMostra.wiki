@@ -115,6 +115,7 @@ Inserida dentro da scrollbar, permitindo com que o conteúdo ocupe espaço fora 
 * SearchBar: uma barra simples de pesquisa, com um ícone de lupa
 
 ## 2.2. Galeria
+### AppBar/IconButton: barra com o título 'Galeria de imagens' + o nome do filme e um botão para voltar à página anterior.
 ### MasonryGridView.builder
 Funciona como o [GridView.builder](), mas permite com que as imagens tenham tamanhos diferentes e fiquem desalinhadas entre si.
 ```dart
@@ -131,9 +132,33 @@ Funciona como o [GridView.builder](), mas permite com que as imagens tenham tama
 ```
 - gridDelegate: SliverSimpleGridDelegateWithFixedCrossAxisCount; define que o formato da grade tem uma quantidade fixa de itens no eixo oposto (nesse caso, horizontal), com 2 itens.
 - itemBuilder: 
-## AppBar/IconButton
+
 
 ## 2.3. Menu dos filmes
+### AppBar/IconButton: barra com o título 'Filmes' e um botão para voltar à página anterior.
+### GridView.count
+```dart
+        child: GridView.count(
+            shrinkWrap: true,
+            primary: false,
+            crossAxisSpacing: 10,
+            crossAxisCount: 2,
+          children: [ /*bo
+            IconButton(icon: Image.asset("assets/cartazes/bela_fera_cartaz.png"), onPressed: (){
+              Navigator.push(
+                context,
+                MaterialPageRoute(builder:
+                (context) => const BelaFeraSobre()),
+              );},
+            ),
+            IconButton(icon: Image.asset("assets/cartazes/jumanji_cartaz.png"), onPressed: (){},),
+            IconButton(icon: Image.asset("assets/cartazes/harry_cartaz.png"), onPressed: (){},),
+            IconButton(icon: Image.asset("assets/cartazes/estomago_cartaz.png"), onPressed: (){},),
+            IconButton(icon: Image.asset("assets/cartazes/sociedade_poetas_cartaz.png"), onPressed: (){},),
+          ],
+        ),
+```
+
 
 ## 2.4. Páginas individuais dos filmes
 * IconButton: um botão com ícone de uma seta para a esquerda, que retorna para a página principal.
