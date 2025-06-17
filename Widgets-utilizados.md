@@ -108,13 +108,14 @@ Inserida dentro da scrollbar, permitindo com que o conteúdo ocupe espaço fora 
 - padding: Coloca uma margem interna, empurrando os conteúdos para dentro.
 - EdgeInsets.only: coloca a margem apenas nos lados especificados (esquerda e direita), com os valores especificados.
 
-# Página principal
+# 2. Por página
+## 2.1. Página principal
 * ListView: coloca os cartazes dos filmes em uma lista que os mostra verticalmente. Seus parâmetros incluem, os elementos que estarão na list, a direção em qual ficarão orientados (vertical/horizontal) e se os itens são ordenados de baixo para cima.
 * IconButton: cria um botão que recebe um ícone, aqui, cada cartaz de um filme é um botão diferente que leva a sua página separada. Cada botão possui um _icon_, que é a imagem do cartaz, um tamanho e uma função que determina o que acontece ao ser clicado.
 * SearchBar: uma barra simples de pesquisa, com um ícone de lupa
 
-# Galeria
-## MasonryGridView.builder
+## 2.2. Galeria
+### MasonryGridView.builder
 Funciona como o [GridView.builder](), mas permite com que as imagens tenham tamanhos diferentes e fiquem desalinhadas entre si.
 ```dart
       child: MasonryGridView.builder(
@@ -130,8 +131,11 @@ Funciona como o [GridView.builder](), mas permite com que as imagens tenham tama
 ```
 - gridDelegate: SliverSimpleGridDelegateWithFixedCrossAxisCount; define que o formato da grade tem uma quantidade fixa de itens no eixo oposto (nesse caso, horizontal), com 2 itens.
 - itemBuilder: 
+## AppBar/IconButton
 
-# Páginas dos filmes
+## 2.3. Menu dos filmes
+
+## 2.4. Páginas individuais dos filmes
 * IconButton: um botão com ícone de uma seta para a esquerda, que retorna para a página principal.
 * CarouselView: uma galeria com imagens do filme. Possui um controlador (que funciona do modo padrão caso não receba atributos), uma lista de filhos, que são as imagens do filme e uma largura para elas.
 * GridView.builder: organiza as imagens e o texto do elenco do filme com uma grade. Recebe uma lista com os elementos contidos, a quantidade de elementos por linha e o espaçamento entre eles.
@@ -170,6 +174,6 @@ Funciona como o [GridView.builder](), mas permite com que as imagens tenham tama
 - shrinkWrap: define
 
 
-# Página de inspirações
+## 2.5. Página de inspirações
 * IconButton: mesma função usada nas páginas dos filmes.
 * ListView: organiza as imagens dos filmes relacionadas aos jogos e os textos que as explicam.
