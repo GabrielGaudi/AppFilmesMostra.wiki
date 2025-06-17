@@ -210,5 +210,5 @@ final List<Map<String, String>> elenco = [
 Cada imagem e nome de personagem é guardado em uma lista, com um valor para cada, identificado pelo texto antes dos dois pontos. Quando a coluna é criada, 'item', que correponde a uma entrada na lista, é acessado, com o texto e a imagem sendo puxados pelo identificador.
 
 ## 2.5. Página de inspirações
-* IconButton: mesma função usada nas páginas dos filmes.
+* Label/IconButton: mesma função usada nas páginas individuais dos filmes.
 * ListView: organiza as imagens dos filmes relacionadas aos jogos e os textos que as explicam.
