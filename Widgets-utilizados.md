@@ -193,7 +193,7 @@ Botão na barra fixa superior para voltar à página anterior.
 - childAspectRatio: define a razão entre a largura e altura da 'caixa' que cada elemento filho ocupa na grade. Usado para impedir vazamento do conteúdo e alinhamento.
 ### Align
 Widget que alinha o conteúdo dentro de si com o atributo alignment, aqui usado para centralizar as imagens e ox textos
-- itemBuilder: gera, repetidamente, pequenas colunas com uma imagem e o texto do nome do personagem, para que um fique embaixo do outro. Cada coluna ocupa um espaço na grade.
+- itemBuilder: gera, repetidamente, pequenas colunas com uma imagem e o texto do nome do personagem, para que um fique embaixo do outro. Cada coluna ocupa um espaço na grade. A variável 'item' representa um elemento na lista com as imagens e texto (abaixo), referente ao parâmetro 'count' do itemBuilder, que identifica o valor do elemento a ser criado com um índex, correspondente ao valor na lista.
 ```dart
 final List<Map<String, String>> elenco = [
       {'imagem': 'assets/bela_fera_sobre/bela_elenco.png', 'nome': 'Bela'},
@@ -207,7 +207,7 @@ final List<Map<String, String>> elenco = [
       {'imagem': 'assets/bela_fera_sobre/chip_elenco.png', 'nome': 'Chip'},
     ];
 ```
-Cada imagem e nome de personagem é guardado em uma lista, com um valor para cada, identificado pelo texto antes dos dois pontos. Quando a coluna é criada
+Cada imagem e nome de personagem é guardado em uma lista, com um valor para cada, identificado pelo texto antes dos dois pontos. Quando a coluna é criada, 'item', que correponde a uma entrada na lista, é acessado, com o texto e a imagem sendo puxados pelo identificador.
 
 ## 2.5. Página de inspirações
 * IconButton: mesma função usada nas páginas dos filmes.
