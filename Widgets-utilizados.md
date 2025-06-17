@@ -65,7 +65,31 @@ bottomNavigationBar: NavigationBar(
 ```
 - AppBar: barra fixa que fica no topo da página, presente em todas as páginas, menos a inicial. Inclui um botão para voltar à página anterior e um título. 'Leading' coloca o objeto filho no canto esquerdo da AppBar, antes do título, 'centerTitle' centraliza o título horizontalmente e 'title' adiciona um texto de título nela. O [IconButton]() é uma seta que retorna para a página anterior.
 
-## 1.4. ListView: 
+## 1.4. IconButton:
+Botão clicavel representado por um elemento visual.
+```dart
+            IconButton(icon: Image.asset("assets/bela_fera_principal.png"), onPressed: (){ 
+              Navigator.push(
+                context, 
+                MaterialPageRoute(
+                  builder: (context) => const GaleriaPagina()
+                )
+              );
+            },),
+```
+```dart
+
+        leading: IconButton(
+          icon: Icon(Icons.arrow_back), 
+          onPressed: (){
+            Navigator.pop(context);
+            }
+        ),
+```
+- icon: o elemento que representa o botão. Pode ser uma imagem ou um ícone pronto do flutter.
+- onPressed: função chamada sempre que o botão é pressionado.
+
+## 1.5. ListView: 
 Inserida dentro da scrollbar, permitindo com que o conteúdo ocupe espaço fora da página, que é mostrado ao arrastar. Coloca os cartazes dos filmes em uma lista que os mostra verticalmente. Seus parâmetros incluem, os elementos que estarão na list, a direção em qual ficarão orientados (vertical/horizontal) e se os itens são ordenados de baixo para cima.
 ```dart
         child: ListView(
@@ -81,12 +105,31 @@ Inserida dentro da scrollbar, permitindo com que o conteúdo ocupe espaço fora 
           ],
         ),
 ```
+- padding: Coloca uma margem interna, empurrando os conteúdos para dentro.
+- EdgeInsets.only: coloca a margem apenas nos lados especificados (esquerda e direita), com os valores especificados.
 
-
-## Página principal
+# Página principal
 * ListView: coloca os cartazes dos filmes em uma lista que os mostra verticalmente. Seus parâmetros incluem, os elementos que estarão na list, a direção em qual ficarão orientados (vertical/horizontal) e se os itens são ordenados de baixo para cima.
 * IconButton: cria um botão que recebe um ícone, aqui, cada cartaz de um filme é um botão diferente que leva a sua página separada. Cada botão possui um _icon_, que é a imagem do cartaz, um tamanho e uma função que determina o que acontece ao ser clicado.
 * SearchBar: uma barra simples de pesquisa, com um ícone de lupa
+
+# Galeria
+## MasonryGridView.builder
+Funciona como o [GridView,builder](), mas permite com que as imagens tenham tamanhos diferentes e fiquem desalinhadas entre si.
+```dart
+      child: MasonryGridView.builder(
+        padding: EdgeInsets.all(16.0),
+        gridDelegate:SliverSimpleGridDelegateWithFixedCrossAxisCount(crossAxisCount: 2),
+        itemCount: 7,
+        itemBuilder: (context, imgNumber) => Padding(
+           
+          padding: const EdgeInsets.all(7.0),
+          child: Image.asset("assets/galeria/bela_fera_galeria${imgNumber + 1}.png"),
+        ),
+     )
+```
+- gridDelegate: SliverSimpleGridDelegateWithFixedCrossAxisCount; define que o formato da grade tem uma quantidade fixa de itens no eixo oposto (nesse caso, horizontal), com 2 itens.
+- itemBuilder: 
 
 ## Páginas dos filmes
 * IconButton: um botão com ícone de uma seta para a esquerda, que retorna para a página principal.
