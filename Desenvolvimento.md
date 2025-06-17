@@ -109,4 +109,11 @@ final ScrollController scrollController = ScrollController();
 )
 ```
 Antes da scrollbar, é declarado o seu controlador, aqui, um 'ScrollController' básico, sem configuração personalizada.
-Dentro do body, entra a 'ScrollBar', envolvendo todo o conteúdo da página, fora a AppBar e a NavigationBar, pois elas são fixas e não arrastam com o resto. Na ScrollBar, atribuímos o controlador básico já criado. A propriedade thumbVisibility define se a barra cinza fica visível sempre ou não.
+Dentro do body, entra a 'ScrollBar', envolvendo todo o conteúdo da página, fora a AppBar e a NavigationBar, pois elas são fixas e não arrastam com o resto. Na ScrollBar, atribuímos o controlador básico já criado.
+-  thumbVisibility: define se a barra cinza fica visível sempre ou não.
+-  interactive: define se a barra pode ser arrastada pelo usuário ou é apenas visual
+-  trackVisibility: define se a barra mais clara no fundo fica visível.
+
+## 4.2. AppBar
+
+## 4.3. TextSpan
