@@ -118,7 +118,7 @@ Inserida dentro da scrollbar, permitindo com que o conteúdo ocupe espaço fora 
 - AppBar/IconButton: 
 Barra com o título 'Galeria de imagens' + o nome do filme e um botão para voltar à página anterior.
 ### MasonryGridView.builder
-Funciona como o [GridView.builder](), mas permite com que as imagens tenham tamanhos diferentes e fiquem desalinhadas entre si.
+Cria uma grade, adicionando os item _filhos_ dentro dela, da esquerda para a direita e de cima para baixo. Permite com que os elementos filhos (imagens) tenham tamanhos diferentes e fiquem desalinhadas entre si.
 ```dart
       child: MasonryGridView.builder(
         padding: EdgeInsets.all(16.0),
