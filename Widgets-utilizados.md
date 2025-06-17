@@ -21,6 +21,29 @@ Dentro do body, entra a 'ScrollBar', envolvendo todo o conteúdo da página, for
 -  trackVisibility: define se a barra mais clara no fundo fica visível.
 
 ## 1.2. NavigationBar: uma barra inferior com botões que trocam entre as 3 páginas principais do aplicativo. Os parâmetros incluem, uma lista de destinos, com as três partes principais, cada uma recebendo, um ícone de um livro, uma casa e uma estrela e uma legenda que será vaza; um índex, que guarda a página atual, e uma função que troca para a página correspondente ao botão pressionado.
+```dart
+bottomNavigationBar: NavigationBar(
+        labelBehavior: NavigationDestinationLabelBehavior.alwaysHide,
+        onDestinationSelected: (int index) {
+          _navegacao(context, index);
+        },
+        selectedIndex: 2,
+        destinations: const [
+          NavigationDestination(
+            icon: Icon(Icons.book_outlined),
+            label: 'Filmes',
+          ),
+          NavigationDestination(
+            icon: Icon(Icons.home_outlined),
+            label: 'Início',
+          ),
+          NavigationDestination(
+            icon: Icon(Icons.star_border_outlined),
+            label: 'Referências',
+          ),
+        ],
+      ),
+```
 
 ## 1.3. AppBar:
 ```dart
