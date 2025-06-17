@@ -134,8 +134,7 @@ Funciona como o [GridView.builder](), mas permite com que as imagens tenham tama
 - gridDelegate: SliverSimpleGridDelegateWithFixedCrossAxisCount; define que o formato da grade tem uma quantidade fixa de itens no eixo oposto (nesse caso, horizontal), com 2 itens.
 - itemCount: quanto Widgets estarão presentes na Grid
 - padding: margem interna entre os filhos na grade
-- itemBuilder: método que gera o Widget inserido (aqui o Padding) várias vezes, preenchendo a grade
-
+- itemBuilder: método que gera o Widget inserido (aqui o Padding) várias vezes, preenchendo a grade até chegar no número de itens em 'itemCount'. O parâmetro 'imgNumber' é um índex que identifica o elemento atual, aumentando a cada geração. Cada imagem da galeria possui um número, de 1 a 7 no nome do arquivo, que é usado para adicioná-las em ordem.
 
 ## 2.3. Menu dos filmes
 - AppBar/IconButton: 
@@ -143,7 +142,6 @@ Barra com o título 'Filmes' e um botão para voltar à página anterior.
 ### GridView.count
 ```dart
         child: GridView.count(
-            shrinkWrap: true,
             primary: false,
             crossAxisSpacing: 10,
             crossAxisCount: 2,
@@ -151,7 +149,7 @@ Barra com o título 'Filmes' e um botão para voltar à página anterior.
           ],
         ),
 ```
-- shrinkWrap
+
 
 
 ## 2.4. Páginas individuais dos filmes
