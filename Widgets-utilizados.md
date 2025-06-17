@@ -110,12 +110,12 @@ Inserida dentro da scrollbar, permitindo com que o conteúdo ocupe espaço fora 
 
 # 2. Por página
 ## 2.1. Página principal
-* ListView: coloca os cartazes dos filmes em uma lista que os mostra verticalmente. Seus parâmetros incluem, os elementos que estarão na list, a direção em qual ficarão orientados (vertical/horizontal) e se os itens são ordenados de baixo para cima.
-* IconButton: cria um botão que recebe um ícone, aqui, cada cartaz de um filme é um botão diferente que leva a sua página separada. Cada botão possui um _icon_, que é a imagem do cartaz, um tamanho e uma função que determina o que acontece ao ser clicado.
-* SearchBar: uma barra simples de pesquisa, com um ícone de lupa
+- ListView: coloca os cartazes dos filmes em uma lista que os mostra verticalmente. Seus parâmetros incluem, os elementos que estarão na list, a direção em qual ficarão orientados (vertical/horizontal) e se os itens são ordenados de baixo para cima.
+- IconButton: cria um botão que recebe um ícone, aqui, cada cartaz de um filme é um botão diferente que leva a sua página separada. Cada botão possui um _icon_, que é a imagem do cartaz, um tamanho e uma função que determina o que acontece ao ser clicado.
+- SearchBar: uma barra simples de pesquisa, com um ícone de lupa
 
 ## 2.2. Galeria
-### AppBar/IconButton: 
+- AppBar/IconButton: 
 Barra com o título 'Galeria de imagens' + o nome do filme e um botão para voltar à página anterior.
 ### MasonryGridView.builder
 Funciona como o [GridView.builder](), mas permite com que as imagens tenham tamanhos diferentes e fiquem desalinhadas entre si.
@@ -132,11 +132,13 @@ Funciona como o [GridView.builder](), mas permite com que as imagens tenham tama
      )
 ```
 - gridDelegate: SliverSimpleGridDelegateWithFixedCrossAxisCount; define que o formato da grade tem uma quantidade fixa de itens no eixo oposto (nesse caso, horizontal), com 2 itens.
-- itemBuilder: 
+- itemCount: quanto Widgets estarão presentes na Grid
+- padding: margem interna entre os filhos na grade
+- itemBuilder: método que gera o Widget inserido (aqui o Padding) várias vezes, preenchendo a grade
 
 
 ## 2.3. Menu dos filmes
-### AppBar/IconButton: 
+- AppBar/IconButton: 
 Barra com o título 'Filmes' e um botão para voltar à página anterior.
 ### GridView.count
 ```dart
@@ -145,21 +147,11 @@ Barra com o título 'Filmes' e um botão para voltar à página anterior.
             primary: false,
             crossAxisSpacing: 10,
             crossAxisCount: 2,
-          children: [ /*bo
-            IconButton(icon: Image.asset("assets/cartazes/bela_fera_cartaz.png"), onPressed: (){
-              Navigator.push(
-                context,
-                MaterialPageRoute(builder:
-                (context) => const BelaFeraSobre()),
-              );},
-            ),
-            IconButton(icon: Image.asset("assets/cartazes/jumanji_cartaz.png"), onPressed: (){},),
-            IconButton(icon: Image.asset("assets/cartazes/harry_cartaz.png"), onPressed: (){},),
-            IconButton(icon: Image.asset("assets/cartazes/estomago_cartaz.png"), onPressed: (){},),
-            IconButton(icon: Image.asset("assets/cartazes/sociedade_poetas_cartaz.png"), onPressed: (){},),
+          children: [ /*botões*/
           ],
         ),
 ```
+- shrinkWrap
 
 
 ## 2.4. Páginas individuais dos filmes
