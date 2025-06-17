@@ -1,5 +1,6 @@
 # 1. Gerais
-## 1.1. ScrollBar: uma barra cinza no lado direito da tela que mostra ao usuário em qual parte da página ele está e pode ser usada para rapidamente subir/descer na página ao ser arrastada.
+## 1.1. ScrollBar: 
+Uma barra cinza no lado direito da tela que mostra ao usuário em qual parte da página ele está e pode ser usada para rapidamente subir/descer na página ao ser arrastada.
 ```dart
 final ScrollController controleBarra = ScrollController();
   return Scaffold(
@@ -20,7 +21,8 @@ Dentro do body, entra a 'ScrollBar', envolvendo todo o conteúdo da página, for
 -  interactive: define se a barra pode ser arrastada pelo usuário ou é apenas visual
 -  trackVisibility: define se a barra mais clara no fundo fica visível.
 
-## 1.2. NavigationBar: uma barra inferior com botões que trocam entre as 3 páginas principais do aplicativo. Os parâmetros incluem, uma lista de destinos, com as três partes principais, cada uma recebendo, um ícone de um livro, uma casa e uma estrela e uma legenda que será vaza; um índex, que guarda a página atual, e uma função que troca para a página correspondente ao botão pressionado.
+## 1.2. NavigationBar e NavigationDestination: 
+Barra inferior com botões que trocam entre as 3 páginas principais do aplicativo. Os parâmetros incluem, uma lista de destinos, com as três partes principais, cada uma recebendo, um ícone de um livro, uma casa e uma estrela sem legenda; um índex, que guarda a página atual, e uma [função](https://github.com/GabrielGaudi/AppFilmesMostra/wiki/Desenvolvimento#31-ondestinationselected) que troca para a página correspondente ao botão pressionado.
 ```dart
 bottomNavigationBar: NavigationBar(
         labelBehavior: NavigationDestinationLabelBehavior.alwaysHide,
@@ -44,6 +46,9 @@ bottomNavigationBar: NavigationBar(
         ],
       ),
 ```
+- label: texto indentificador do botão
+- labelBehaviour: define como o texto indentificador de cada ícone aparece. Aqui eles estão invisíveis.
+- icon: o elemento visual que representa o botão na barra de navegação.
 
 ## 1.3. AppBar:
 ```dart
@@ -60,6 +65,22 @@ bottomNavigationBar: NavigationBar(
 ```
 - AppBar: barra fixa que fica no topo da página, presente em todas as páginas, menos a inicial. Inclui um botão para voltar à página anterior e um título. 'Leading' coloca o objeto filho no canto esquerdo da AppBar, antes do título, 'centerTitle' centraliza o título horizontalmente e 'title' adiciona um texto de título nela. O [IconButton]() é uma seta que retorna para a página anterior.
 
+## 1.4. ListView: 
+Inserida dentro da scrollbar, permitindo com que o conteúdo ocupe espaço fora da página, que é mostrado ao arrastar. Coloca os cartazes dos filmes em uma lista que os mostra verticalmente. Seus parâmetros incluem, os elementos que estarão na list, a direção em qual ficarão orientados (vertical/horizontal) e se os itens são ordenados de baixo para cima.
+```dart
+        child: ListView(
+          padding: EdgeInsets.only(left: 5.0, right: 7.5),
+          children: [
+            IconButton(icon: Image.asset("assets/bela_fera_principal.png"), onPressed: (){ 
+              Navigator.push(context, MaterialPageRoute(builder: (context) => const GaleriaPagina()));},),
+
+            IconButton(icon: Image.asset("assets/jumanji_principal.png"), onPressed: (){},),
+            IconButton(icon: Image.asset("assets/harry_principal.png"), onPressed: (){},),
+            IconButton(icon: Image.asset("assets/estomago_principal.png"), onPressed: (){},),
+            IconButton(icon: Image.asset("assets/sociedade_poetas_principal.png"), onPressed: (){},),
+          ],
+        ),
+```
 
 
 ## Página principal
