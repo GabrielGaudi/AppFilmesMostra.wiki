@@ -115,5 +115,12 @@ Dentro do body, entra a 'ScrollBar', envolvendo todo o conteúdo da página, for
 -  trackVisibility: define se a barra mais clara no fundo fica visível.
 
 ## 4.2. AppBar
+Barra fixa que fica no topo da página. Aqui, inclui um botão para voltar à página anterior e um título.
 
 ## 4.3. TextSpan
+Utilizado para permitir que o texto da AppBar possua 2 linhas
+
+## 4.. Scaffold
+Implementa o design Material na página
+
+## 4..
