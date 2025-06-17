@@ -156,7 +156,8 @@ Barra com o título 'Filmes' e um botão para voltar à página anterior.
 - AppBar/IconButton: 
 Botão na barra fixa superior para voltar à página anterior.
 
-### GridView.builder: organiza as imagens e o texto do elenco do filme com uma grade. Recebe uma lista com os elementos contidos, a quantidade de elementos por linha e o espaçamento entre eles.
+### GridView.builder: 
+Organiza as imagens e o texto do elenco do filme com uma grade. Recebe uma lista com os elementos contidos, a quantidade de elementos por linha e o espaçamento entre eles.
 ```dart
          GridView.builder(
            scrollDirection: Axis.vertical,
