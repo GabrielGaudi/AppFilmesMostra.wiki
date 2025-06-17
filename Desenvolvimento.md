@@ -1,5 +1,18 @@
 # 1. Construção de páginas
-## 1.1 Arquivos(.dart)
+## 1.1. Pasta Lib
+![image](https://github.com/user-attachments/assets/c9caef08-9ba3-4009-8998-37e15da76043)<br>
+Criação de um arquivo para cada página na pasta 'lib'
+
+## 1.2. Imagens e texto
+![image](https://github.com/user-attachments/assets/40593f51-75ce-473c-9ba6-f342e473cb60)<br>
+Criação da pasta assets e de subpastas nela para armazenar as imagens, de acordo com a página onde ficarão e das fontes do texto no aplicativo.
+
+## 1.3. Configurando o arquivo 'pubspec.yaml'
+![image](https://github.com/user-attachments/assets/b45f2317-9dc8-48bb-85bf-987233ca5432)<br>
+Dentro de 'pubspec.yaml', adiciona-se uma dependência para o uso do pacote do Flutter 'Staggered grid view', com o Widget 'MasonryGridView.builder'.
+Em 'flutter', inserimos todos os arquivos de fora que serão utilizados, como a pasta 'assets' e suas subpastas contendo as imagens e as fontes, pelo nome da família de fonte.
+
+## 1.4. Método 'main' e classes das páginas
 
 
 # 2. Métodos Próprios
