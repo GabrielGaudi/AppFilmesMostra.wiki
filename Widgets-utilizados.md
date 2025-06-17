@@ -115,7 +115,7 @@ Inserida dentro da scrollbar, permitindo com que o conteúdo ocupe espaço fora 
 
 # Galeria
 ## MasonryGridView.builder
-Funciona como o [GridView,builder](), mas permite com que as imagens tenham tamanhos diferentes e fiquem desalinhadas entre si.
+Funciona como o [GridView.builder](), mas permite com que as imagens tenham tamanhos diferentes e fiquem desalinhadas entre si.
 ```dart
       child: MasonryGridView.builder(
         padding: EdgeInsets.all(16.0),
@@ -131,11 +131,45 @@ Funciona como o [GridView,builder](), mas permite com que as imagens tenham tama
 - gridDelegate: SliverSimpleGridDelegateWithFixedCrossAxisCount; define que o formato da grade tem uma quantidade fixa de itens no eixo oposto (nesse caso, horizontal), com 2 itens.
 - itemBuilder: 
 
-## Páginas dos filmes
+# Páginas dos filmes
 * IconButton: um botão com ícone de uma seta para a esquerda, que retorna para a página principal.
 * CarouselView: uma galeria com imagens do filme. Possui um controlador (que funciona do modo padrão caso não receba atributos), uma lista de filhos, que são as imagens do filme e uma largura para elas.
-* GridView: organiza as imagens e o texto do elenco do filme com uma grade. Recebe uma lista com os elementos contidos, a quantidade de elementos por linha e o espaçamento entre eles.
+* GridView.builder: organiza as imagens e o texto do elenco do filme com uma grade. Recebe uma lista com os elementos contidos, a quantidade de elementos por linha e o espaçamento entre eles.
+```dart
+         GridView.builder(
+           scrollDirection: Axis.vertical,
+           shrinkWrap: true,
+           controller: controleBarra, 
+           itemCount: elenco.length,
+           gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(crossAxisCount: 2, childAspectRatio: 1/1.1), 
+           itemBuilder: (context, count){
+             final item = elenco[count];
+             return Column(
+               mainAxisAlignment: MainAxisAlignment.center,
+               crossAxisAlignment: CrossAxisAlignment.start,
+               children: [
+                 Align(
+                   alignment: Alignment.center,
+                   child: Image.asset(item['image']!, width: 149,
+                 ),
+                 ),
 
-## Página de inspirações
+                 Align(
+                   alignment: Alignment.center,
+                   child: Text(item['name']!, style: TextStyle(fontFamily: "Caudex", fontSize: 22), 
+                 ),
+                 ),
+                 Spacer(flex: 2),
+                 
+               ],
+             );
+           },
+         ),
+```
+- scrollDirection: a direção para qual a tela é expandida e a scrollbar vai para.
+- shrinkWrap: define
+
+
+# Página de inspirações
 * IconButton: mesma função usada nas páginas dos filmes.
-* GridView: organiza as imagens dos filmes relacionadas aos jogos e os textos que as explicam.
+* ListView: organiza as imagens dos filmes relacionadas aos jogos e os textos que as explicam.
