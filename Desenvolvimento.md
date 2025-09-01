@@ -66,9 +66,25 @@ O 'Widget build' cria o elemento, que será adicionado à página, retornando(ou
   }
 ```
 
+
 Utilizado em todas as páginas, esse método controla a navegação entra as três páginas principais do aplicativo pela bottomNavigationBar.
 É chamado pelo método do Flutter 'onDestinationSelected', com o valor do índex do botão clicado como parâmetro.
-No método '_navegacao', o valor do índex é utilizado para enviar o usuário para a página correspondente, o que é feito com um _switch-case_, que recebe o valor do índex e o compara com o número no 'case', realizando o método Navigator.push, com a página referente ao botão escolhido
+No método '_navegacao', o valor do índex é utilizado para enviar o usuário para a página correspondente, o que é feito com um _switch-case_, que recebe o valor do índex e o compara com o número no 'case', realizando o método Navigator.push, com a página referente ao botão escolhido.
+
+
+## 2.2 _launchUrl(Uri url)
+```dart
+  Future<void> _launchUrl(Uri url) async {
+
+    if (!await launchUrl(url)) {
+          throw Exception('Could not launch $url');
+      }
+  }
+```
+```dart
+onPressed: () => _launchURL(linkSocial),
+```
+Método 'Future' é assíncrono, sendo executado separadamente do resto da aplicação para não parar a execução dela enquanto tenta abrir o link. Usa o pacote 'url_launcher' para abrir link externo no navegador. Caso demore muito para abrir a página, ele cria uma exceção, informando que o encaminhamento falhou.
 
 
 # 3. Métodos do Flutter
