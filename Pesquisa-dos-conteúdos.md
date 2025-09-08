@@ -3,16 +3,22 @@
 <h3>Sinopse:</h3>
 <p> Moradora de uma pequena aldeia francesa, Bela tem o pai capturado pela Fera e decide entregar sua vida ao estranho ser em troca da liberdade do progenitor. No castelo, ela conhece objetos mágicos e descobre que a Fera é na verdade um príncipe que precisa de amor para voltar à forma humana.
 
+<br>
 
 <h3>Gênero:</h3>
 <p> Romance
+
+<br>
 
 <h3>Diretores:</h3>
 <p> - Gary Trousdale é um cineasta estadunidense, atuando na direção e produção de muitas animações da Disney.
 <p> - Kirk Wise é um cineasta estadunidense que, ao lado de Gary Trousdale, dirige e coordena a produção de boa parte das animações da Disney.
 
+<br>
+
 <h3>Empresa/Studio:</h3>
 <p> O Walt Disney Animation Studio é um estúdio de animação dirigido por cineastas, responsável pela criação de alguns dos filmes mais amados já feitos. Localizada em Burbank e Vancouver, a Disney Animation continua a desenvolver seu rico legado de inovação e criatividade, desde o primeiro longa-metragem totalmente animado - Branca de Neve e os Sete Anões, de 1937 - até Zootopia 2, de 2025.
+
 
 <h3>Dados de lançamento:</h3>
 <p> Uma versão inacabada de A Bela e a Fera estreou no Festival de cinema de Nova York em 29 de setembro de 1991, antes de seu amplo lançamento em 22 de novembro de 1991. No Brasil o lançamento ocorreu no dia 13 de dezembro de 1991.
