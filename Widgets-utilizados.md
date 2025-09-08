@@ -159,41 +159,43 @@ Botão na barra fixa superior para voltar à página anterior.
 ### GridView.builder: 
 Organiza as imagens e o texto do elenco do filme com uma grade. Recebe uma lista com os elementos contidos, a quantidade de elementos por linha e o espaçamento entre eles.
 ```dart
-         GridView.builder(
-           scrollDirection: Axis.vertical,
-           shrinkWrap: true,
-           controller: controleBarra, 
-           itemCount: elenco.length,
-           gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(crossAxisCount: 2, childAspectRatio: 1/1.1), 
-           itemBuilder: (context, count){
-             final item = elenco[count];
-             return Column(
-               mainAxisAlignment: MainAxisAlignment.center,
-               crossAxisAlignment: CrossAxisAlignment.start,
-               children: [
-                 Align(
-                   alignment: Alignment.center,
-                   child: Image.asset(item['image']!, width: 149,
-                 ),
-                 ),
+  GridView.builder(
 
-                 Align(
-                   alignment: Alignment.center,
-                   child: Text(item['name']!, style: TextStyle(fontFamily: "Caudex", fontSize: 22), 
-                 ),
-                 ),
+                primary: false,
+                scrollDirection: Axis.vertical,
+                shrinkWrap: true,
+                itemCount: elenco.length,
+                gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(crossAxisCount: 2, childAspectRatio: 1/1.1), 
+                itemBuilder: (context, count){
+                  final item = elenco[count];
+                  return Column(
+                    
+                    children: [
+                      Align(
+                        alignment: Alignment.center,
+                        child: Image.asset(item.linkImagem, width: 149,
+                      ),
+                      ),
 
-               ],
-             );
-           },
-         ),
+                      Align(
+                        alignment: Alignment.center,
+                        child: Text(item.nomePersonagem, style: TextStyle(fontFamily: "Caudex", fontSize: 22), 
+                      ),
+                      ),
+                      
+                    ],
+                  );
+                },
+              ),
 ```
 - scrollDirection: a direção para qual a tela é expandida e a scrollbar vai para.
 - shrinkWrap: faz o tamanho do GridView se encaixar com os elementos filhos. Impede que o tamanho da grade se torne infinito.
 - gridDelegate: SliverGridDelegateWithFixedCrossAxisCount; define a quantidade de itens no eixo oposto (horizontal) da navegação pelo atributo crossAxisCount
 - childAspectRatio: define a razão entre a largura e altura da 'caixa' que cada elemento filho ocupa na grade. Usado para impedir vazamento do conteúdo e alinhamento.
+- itemCount: Quantidade de items na grade, correspondente a quantidade de objetos no json.
+- count: número que identifica cada elemento, aumentando até alcançar o valor máximo, definido em 'itemCount'. Usado para pegar cada objeto no json como índice.
 ### Align
-Widget que alinha o conteúdo dentro de si com o atributo alignment, aqui usado para centralizar as imagens e ox textos
+Widget que alinha o conteúdo dentro de si com o atributo alignment, aqui usado para centralizar as imagens e os textos
 - itemBuilder: gera, repetidamente, pequenas colunas com uma imagem e o texto do nome do personagem, para que um fique embaixo do outro. Cada coluna ocupa um espaço na grade. A variável 'item' representa um elemento na lista com as imagens e texto (abaixo), referente ao parâmetro 'count' do itemBuilder, que identifica o valor do elemento a ser criado com um índex, correspondente ao valor na lista.
 ```dart
 final List<Map<String, String>> elenco = [
