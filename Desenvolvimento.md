@@ -88,8 +88,57 @@ Método 'Future' é assíncrono, sendo executado separadamente do resto da aplic
 Aqui, o link chamado é obtido pela lista puxada do arquivo json, referenciada pelo índice 0 pois nos arquivos de link há apenas 1 objeto contendo os três links, chamados pelo nome do atributo definido na classe de conversão do json, mostrada abaixo.
 <br>
 
-## Métodos para conversão Json
-### Classes com métodos para converter o json em lista (Elenco, Links e Sobre)
+
+
+# 3. Métodos do Flutter
+## 3.1 onDestinationSelected:
+```dart
+labelBehavior: NavigationDestinationLabelBehavior.alwaysHide,
+onDestinationSelected: (int index) {
+          _navegacao(context, index);
+        },
+        selectedIndex: 1,
+        destinations: const [
+          NavigationDestination(
+            icon: Icon(Icons.book_outlined),
+            label: 'Filmes',
+          ),
+          NavigationDestination(
+            icon: Icon(Icons.home_outlined),
+            label: 'Início',
+          ),
+          NavigationDestination(
+            icon: Icon(Icons.star_border_outlined),
+            label: 'Referências',
+          ),
+        ],
+```
+Sempre que um botão da NavigationBar é pressionado, esse método é chamado. Ele coloca o valor do índex desse botão, representado pela 'NavigationDestination, na lista 'destinations', na variável index. Abaixo do método, a propriedade 'selectedIndex' defina qual botão foi pressionado, deixando-o sombreado.
+
+## 3.2 Navigator.push
+```dart
+Navigator.push(context,
+  MaterialPageRoute(builder:
+  (context) => const BelaFeraSobre()),
+);},
+```
+Envia o usuário para outra página, criando uma rota de navegação pelo 'MaterialPageRoute', carregando a página especificada após o sinal '=>' e adicionando ela na rota.
+
+## 3.3 Navigator.pop
+```dart
+Navigator.pop(context);
+```
+A rota criada pelo 'Navigator.push' guarda todas as páginas acessadas, em ordem, até a página de início. Esse método retorna para a última página dessa rota, anterior à atual.
+
+
+# 4 Continuação do desenvolvimento (2º Semestre)
+# 4.1. Alterações no pubspec.yaml
+
+- Adição do pacote url_launcher para navegação externa
+- Referências dos arquivos json nos assets
+
+## 4.2 Métodos para conversão Json
+### 4.2.1 Classes com métodos para converter o json em lista (Elenco, Links e Sobre)
 ```dart
 class Elenco{
   late String nomePersonagem;
@@ -150,7 +199,7 @@ class Links{
 Do mesmo jeito, esse método pega os valores pela sua chave no json, mas antes de atribuí-los, eles são convertidos em Uri no método 'UrlConverter' para serem usados como links na navegação externa.
 
 
-### Método que carrega o json no flutter
+### 4.2.2 Método que carrega o json no flutter
 ```dart
 List<Elenco> elenco = List.empty();
 
@@ -165,44 +214,3 @@ List<Elenco> elenco = List.empty();
   }
 ```
 Método assíncrono pois precisa esperar o retorno do arquivo json. Ele passa o conteúdo do json para uma String que é convertida para um mapa com o método da classe externa. SetState atualiza o aplicativo e o elemento para garantir que ele seja carregado. Isso é feito igualmente para todos os arquivos json, com as diferenças estando nas classes externas e seus métodos para conversão.
-
-
-# 3. Métodos do Flutter
-## 3.1 onDestinationSelected:
-```dart
-labelBehavior: NavigationDestinationLabelBehavior.alwaysHide,
-onDestinationSelected: (int index) {
-          _navegacao(context, index);
-        },
-        selectedIndex: 1,
-        destinations: const [
-          NavigationDestination(
-            icon: Icon(Icons.book_outlined),
-            label: 'Filmes',
-          ),
-          NavigationDestination(
-            icon: Icon(Icons.home_outlined),
-            label: 'Início',
-          ),
-          NavigationDestination(
-            icon: Icon(Icons.star_border_outlined),
-            label: 'Referências',
-          ),
-        ],
-```
-Sempre que um botão da NavigationBar é pressionado, esse método é chamado. Ele coloca o valor do índex desse botão, representado pela 'NavigationDestination, na lista 'destinations', na variável index. Abaixo do método, a propriedade 'selectedIndex' defina qual botão foi pressionado, deixando-o sombreado.
-
-## 3.2 Navigator.push
-```dart
-Navigator.push(context,
-  MaterialPageRoute(builder:
-  (context) => const BelaFeraSobre()),
-);},
-```
-Envia o usuário para outra página, criando uma rota de navegação pelo 'MaterialPageRoute', carregando a página especificada após o sinal '=>' e adicionando ela na rota.
-
-## 3.3 Navigator.pop
-```dart
-Navigator.pop(context);
-```
-A rota criada pelo 'Navigator.push' guarda todas as páginas acessadas, em ordem, até a página de início. Esse método retorna para a última página dessa rota, anterior à atual.
