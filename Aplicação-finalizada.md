@@ -9,7 +9,7 @@ Apresenta um cartaz menor dos filmes, levando para as galerias de imagens.
 ![image](https://github.com/user-attachments/assets/f292a04b-e636-475d-ae4e-b73cd38266e5)
 <br>
 # Galeria de imagens
-Mostra algumas imagens de momentos do filme.
+Mostra algumas imagens de momentos do filme.<br>
 ![image](https://github.com/user-attachments/assets/fa7d9fbb-35ee-44cb-ae18-ca0793b08312)
 
 # Página de Filmes
