@@ -238,3 +238,4 @@ class BelaFera extends State<BelaFeraSobre>{
 [...]
 }
 ```
+'initState' chama os métodos de conversão assim que a página é carregada.
