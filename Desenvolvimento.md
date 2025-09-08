@@ -86,6 +86,84 @@ onPressed: () => _launchURL(linkSocial),
 ```
 Método 'Future' é assíncrono, sendo executado separadamente do resto da aplicação para não parar a execução dela enquanto tenta abrir o link. Usa o pacote 'url_launcher' para abrir link externo no navegador. Caso demore muito para abrir a página, ele cria uma exceção, informando que o encaminhamento falhou.
 
+## Métodos para conversão Json
+### Classes com métodos para converter o json em lista (Elenco, Links e Sobre)
+```dart
+class Elenco{
+  late String nomePersonagem;
+  late String linkImagem;
+
+  Elenco(){
+    nomePersonagem = "";
+    linkImagem = "";
+}
+
+  Elenco.criar(this.nomePersonagem, this.linkImagem);
+
+  Elenco.pegarJson(Map<String, dynamic> json)
+  : nomePersonagem = json['Nome'] as String,
+  linkImagem = json['Imagem'] as String;
+
+  Map<String, dynamic> paraJson() =>{
+    'nomePersonagem': nomePersonagem,
+    'imagemPersonagem': linkImagem,
+  };
+
+}
+```
+Declara as strings que serão usadas no app no texto e links de imagem como late, pois receberão um valor depois da declaração, sendo inicializados vazios.
+O método 'pegarJson' atribui o valor correspondente a uma chave do json para cada variável em um elemento da lista.
+<br>
+```dart
+class Links{
+  late Uri trailer;
+  late Uri site;
+  late Uri social;
+
+  Links(){
+    trailer = Uri();
+    site = Uri();
+    social = Uri();
+  }
+
+  Links.criar(this.trailer, this.site, this.social);
+
+  Links.pegarJson(Map<String, dynamic> json)
+  : trailer = Links.urlConverter(json['Trailer']),
+  site = Links.urlConverter(json['Site']),
+  social = Links.urlConverter(json['Rede Social']);
+
+    Map<String, dynamic> paraJson() =>{
+    'Trailer': trailer,
+    'Site': site,
+    'Rede Social' : social
+  };
+
+  static Uri urlConverter(String link){
+    final convert = Uri.parse(link);
+    return convert;
+  }
+}
+```
+Do mesmo jeito, esse método pega os valores pela sua chave no json, mas antes de atribuí-los, eles são convertidos em Uri no método 'UrlConverter' para serem usados como links na navegação externa.
+
+
+### Método que carrega o json no flutter
+```dart
+List<Elenco> elenco = List.empty();
+
+ Future<void> elencoJson() async {
+    final String response = await rootBundle.loadString('assets/galeria.json');
+    Iterable data = await json.decode(response);
+    elenco =  List<Elenco>.from(data.map((model)=> Elenco.pegarJson(model)));
+
+    setState(() {
+      elenco;
+    });
+  }
+```
+Método assíncrono pois precisa esperar o retorno do arquivo json. Ele passa o conteúdo do json para uma String que é convertida para um mapa com o método da classe externa. SetState atualiza o aplicativo e o elemento para garantir que ele seja carregado.
+
 
 # 3. Métodos do Flutter
 ## 3.1 onDestinationSelected:
