@@ -82,9 +82,10 @@ No método '_navegacao', o valor do índex é utilizado para enviar o usuário p
   }
 ```
 ```dart
-onPressed: () => _launchURL(linkSocial),
+onPressed:() => _launchURL(links[0].trailer),
 ```
 Método 'Future' é assíncrono, sendo executado separadamente do resto da aplicação para não parar a execução dela enquanto tenta abrir o link. Usa o pacote 'url_launcher' para abrir link externo no navegador. Caso demore muito para abrir a página, ele cria uma exceção, informando que o encaminhamento falhou.
+Aqui, o link chamado é obtido pela lista puxada do arquivo json, referenciada pelo índice 0 pois nos arquivos de link há apenas 1 objeto contendo os três links, chamados pelo nome do atributo definido na classe de conversão do json, mostrada abaixo.
 <br>
 
 ## Métodos para conversão Json
