@@ -192,23 +192,49 @@ Organiza as imagens e o texto do elenco do filme com uma grade. Recebe uma lista
 - shrinkWrap: faz o tamanho do GridView se encaixar com os elementos filhos. Impede que o tamanho da grade se torne infinito.
 - gridDelegate: SliverGridDelegateWithFixedCrossAxisCount; define a quantidade de itens no eixo oposto (horizontal) da navegação pelo atributo crossAxisCount
 - childAspectRatio: define a razão entre a largura e altura da 'caixa' que cada elemento filho ocupa na grade. Usado para impedir vazamento do conteúdo e alinhamento.
-- itemCount: Quantidade de items na grade, correspondente a quantidade de objetos no json.
-- count: número que identifica cada elemento, aumentando até alcançar o valor máximo, definido em 'itemCount'. Usado para pegar cada objeto no json como índice.
+
 ### Align
 Widget que alinha o conteúdo dentro de si com o atributo alignment, aqui usado para centralizar as imagens e os textos
-- itemBuilder: gera, repetidamente, pequenas colunas com uma imagem e o texto do nome do personagem, para que um fique embaixo do outro. Cada coluna ocupa um espaço na grade. A variável 'item' representa um elemento na lista com as imagens e texto (abaixo), referente ao parâmetro 'count' do itemBuilder, que identifica o valor do elemento a ser criado com um índex, correspondente ao valor na lista.
-```dart
-final List<Map<String, String>> elenco = [
-      {'imagem': 'assets/bela_fera_sobre/bela_elenco.png', 'nome': 'Bela'},
-      {'imagem': 'assets/bela_fera_sobre/fera_elenco.png', 'nome': 'Fera'},
-      {'imagem': 'assets/bela_fera_sobre/gaston_elenco.png', 'nome': 'Gaston'},
-      {'imagem': 'assets/bela_fera_sobre/maurice_elenco.png', 'nome': 'Maurice'},
-      {'imagem': 'assets/bela_fera_sobre/lefou_elenco.png', 'nome': 'LeFou'},
-      {'imagem': 'assets/bela_fera_sobre/lumiere_elenco.png', 'nome': 'Lumière'},
-      {'imagem': 'assets/bela_fera_sobre/relogio_elenco.png', 'nome': 'Relógio'},
-      {'imagem': 'assets/bela_fera_sobre/sra_samovar_elenco.png', 'nome': 'Srª Samovar'},
-      {'imagem': 'assets/bela_fera_sobre/chip_elenco.png', 'nome': 'Chip'},
-    ];
+- itemBuilder: gera, repetidamente, pequenas colunas com uma imagem e o texto do nome do personagem, para que um fique embaixo do outro. Cada coluna ocupa um espaço na grade. A variável 'item' representa um objeto na lista convertida do json com as imagens e texto (abaixo), referente ao parâmetro 'count' do itemBuilder, que identifica o valor do elemento a ser criado com um índex, correspondente ao valor na lista.
+```json
+ [
+        {
+            "Nome": "Bela",
+            "Imagem": "assets/bela_fera_sobre/bela_elenco.png"
+        },
+        {
+            "Nome": "Fera",
+            "Imagem": "assets/bela_fera_sobre/fera_elenco.png"
+        },
+        {
+            "Nome": "Gaston",
+            "Imagem": "assets/bela_fera_sobre/gaston_elenco.png" 
+        },
+        {
+            "Nome": "Maurice",
+            "Imagem": "assets/bela_fera_sobre/maurice_elenco.png" 
+        },
+        {
+            "Nome": "LeFou",
+            "Imagem": "assets/bela_fera_sobre/lefou_elenco.png"
+        },
+        {
+            "Nome": "Lumière",
+            "Imagem": "assets/bela_fera_sobre/lumiere_elenco.png"
+        },
+        {
+            "Nome": "Relógio",
+            "Imagem": "assets/bela_fera_sobre/relogio_elenco.png"
+        },
+        {
+            "Nome": "Srª Samovar",
+            "Imagem": "assets/bela_fera_sobre/sra_samovar_elenco.png"
+        },
+        {
+            "Nome": "Chip",
+            "Imagem": "assets/bela_fera_sobre/chip_elenco.png"
+        }
+    ]
 ```
 Cada imagem e nome de personagem é guardado em uma lista, com um valor para cada, identificado pelo texto antes dos dois pontos. Quando a coluna é criada, 'item', que correponde a uma entrada na lista, é acessado, com o texto e a imagem sendo puxados pelo identificador.
 
