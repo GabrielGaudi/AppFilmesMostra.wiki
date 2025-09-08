@@ -38,7 +38,6 @@
 
 ![bela-e-fera-capa](https://github.com/user-attachments/assets/6d59c04b-2b2c-47aa-934d-de2ba4863a73)
 
-![image_9b50b97f](https://github.com/user-attachments/assets/5d1cbe31-5872-4f51-9ff9-6420b91fceb0)
-
+![image_9b50b97f](https://github.com/user-attachments/assets/9876e4d0-494f-4c66-a705-709b1709fd37)
 
 
