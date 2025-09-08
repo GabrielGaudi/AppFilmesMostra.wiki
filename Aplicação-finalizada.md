@@ -18,6 +18,7 @@ Página para navegação nas páginas individuais de cada filme com um cartaz co
 
 # Página individual do filme
 Destaca cada filme, com informações sobre sua história, desenvolvimento, personagens e recursos adicionais (trailer, site, rede social) para mais informações.
+<br>
 ![image](https://github.com/user-attachments/assets/1537b2d4-5d00-4538-9d9e-1497bd18866e)
 ![image](https://github.com/user-attachments/assets/0d790b79-d48c-464c-965a-b064920bc075)
 ![image](https://github.com/user-attachments/assets/e5a729a0-5b12-4528-9579-2ebd3018f8db)
