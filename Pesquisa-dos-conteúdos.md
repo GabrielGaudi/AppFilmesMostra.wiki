@@ -46,4 +46,126 @@
 
 ![image_9b50b97f](https://github.com/user-attachments/assets/9876e4d0-494f-4c66-a705-709b1709fd37)
 
+## Jumanji
+
+<h3>Sinopse</h3>
+<p>Quatro adolescentes encontram um videogame cuja ação se passa em uma floresta tropical. Empolgados com o jogo, eles escolhem seus avatares para o desafio, mas um evento inesperado faz com que eles sejam transportados para dentro do universo fictício, transformando-os nos personagens da aventura.
+</p>
+
+<h3>Gênero</h3>
+<p>Aventura</p>
+
+<h3>Direção</h3>
+<p>Joe Johnston- Joseph Eggleston "Joe" Johnston II é um cineasta, produtor, escritor e artista de efeitos visuais norte-americano. É mais conhecido por dirigir filmes movidos a efeitos, incluindo Querida, Encolhi as Crianças, Rocketeer, Jumanji, Jurassic Park III, O Lobisomem e Capitão América: O Primeiro Vingador.</p>
+
+<h3>Empresa/Estúdio</h3>
+<p>TriStar Pictures e pela Columbia Pictures.</p>
+
+<h3>Dados de lançamento</h3>
+<p>29/06/1996</p>
+
+<h3>Elenco/Personagens</h3>
+<p>
+    - Alan Parrish,
+<p> - Judy Shepherd,
+<p> - Peter Shepherd,
+ <p> - Sarah Whittle,
+<p> - Nora Shepherd,
+<p> - Carl Bentley,
+
+<h3>Galeria de imagens</h3>
+<p>
+<img width="1960" height="1034" alt="image" src="https://github.com/user-attachments/assets/5ddfdb64-1459-4937-a253-91b8c88b8d2b" />
+
+</p>
+<p>
+<img width="1000" height="666" alt="image" src="https://github.com/user-attachments/assets/e1459ffc-4806-4c92-99de-7b2971747d4a" />
+
+</p>
+<p>
+<img width="550" height="477" alt="image" src="https://github.com/user-attachments/assets/a497b498-8228-475f-ab77-ab1686aa2c04" />
+
+</p>
+
+## Sociedade dos Poetas Mortos
+
+<h3>Sinopse</h3>
+<p>O novo professor de Inglês John Keating é introduzido a uma escola preparatória de meninos que é conhecida por suas antigas tradições e alto padrão. Ele usa métodos pouco ortodoxos para atingir seus alunos, que enfrentam enormes pressões de seus pais e da escola. Com a ajuda de Keating, os alunos Neil Perry, Todd Anderson e outros aprendem como não serem tão tímidos, seguir seus sonhos e aproveitar cada dia.</p>
+
+<h3>Gênero</h3>
+<p>Drama</p>
+
+<h3>Direção</h3>
+<p>Peter Weir, que dirigiu também O Show de Truman.</p>
+
+<h3>Empresa/Estúdio</h3>
+<p>Walt Disney Studios</p>
+
+<h3>Dados de lançamento</h3>
+<p>02/06/1989</p>
+
+<h3>Elenco/Personagens</h3>
+<p>
+    - John Keating,
+<p>  - Neil Perry,
+<p> -  Todd Anderson,
+ <p> - Charlie Dalton,
+<p> - Knox Overstreet,
+<p> - Steven Meeks,
+<p> - Richard Cameron,
+<p>  - Sr. Nolan,
+<p> - Sr. Perry,
+
+<h3>Galeria de imagens</h3>
+<p>
+<img width="840" height="630" alt="image" src="https://github.com/user-attachments/assets/16f2b962-84ed-4200-8a1b-cfb14de35f6a" />
+
+</p>
+<p>
+<img width="800" height="420" alt="image" src="https://github.com/user-attachments/assets/c4dba3e7-27d1-49a2-97ee-9fa4bcc9c283" />
+
+</p>
+<p>
+<img width="1024" height="683" alt="image" src="https://github.com/user-attachments/assets/550c9d01-31dc-49e5-92c1-2acb2c9811d0" />
+
+</p>
+
+
+## Harry Potter e a Pedra Filosofal
+
+<h3>Sinopse</h3>
+<p>Harry Potter é um garoto órfão que vive infeliz com seus tios, os Dursleys. Ele recebe uma carta contendo um convite para ingressar em Hogwarts, uma famosa escola especializada em formar jovens bruxos. Inicialmente, Harry é impedido de ler a carta por seu tio, mas logo recebe a visita de Hagrid, o guarda-caça de Hogwarts, que chega para levá-lo até a escola. Harry adentra um mundo mágico que jamais imaginara, vivendo diversas aventuras com seus novos amigos, Rony Weasley e Hermione Granger.</p>
+
+<h3>Gênero</h3>
+<p>Fantasia</p>
+
+<h3>Direção</h3>
+<p>Chris Columbus":"Christopher Columbus é um diretor norte-americano. Dirigiu Harry Potter e a Pedra Filosofal, o primeiro filme da série Harry Potter, e Harry Potter e a Câmara Secreta, o segundo da série. Ele parou de dirigir a série pois queria curtir sua família. Contudo, aceitou o convite de J.K.</p>
+
+<h3>Empresa/Estúdio</h3>
+<p>Warner Bros. Entertainment</p>
+
+<h3>Dados de lançamento</h3>
+<p>23/11/2001</p>
+
+<h3>Elenco/Personagens</h3>
+<p>
+    - Harry Potter,
+<p>  - Hermione Granger,
+<p> -  Ron Weasley,
+ <p> - Lord Voldemort,
+<p> - Albus Dumbledore,
+<p> - Rúbeo Hagrid,
+<p> - Severus Snape,
+<p>  - Minerva,
+<h3>Galeria de imagens</h3>
+<p>
+<img width="640" height="940" alt="image" src="https://github.com/user-attachments/assets/c8e7e2ce-00fc-4a09-b7ce-e95808c1456e" />
+</p>
+<p>
+<img width="970" height="546" alt="image" src="https://github.com/user-attachments/assets/181cc336-213a-49b9-a3f8-181d2517aa73" />
+</p>
+<p>
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/136bc471-3914-49a7-ad8c-0104c7288350" />
+</p>
 
