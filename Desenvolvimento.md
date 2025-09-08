@@ -132,7 +132,7 @@ A rota criada pelo 'Navigator.push' guarda todas as páginas acessadas, em ordem
 
 
 # 4 Continuação do desenvolvimento (2º Semestre)
-# 4.1. Alterações no pubspec.yaml
+## 4.1. Alterações no pubspec.yaml
 
 - Adição do pacote url_launcher para navegação externa
 - Referências dos arquivos json nos assets
@@ -214,3 +214,27 @@ List<Elenco> elenco = List.empty();
   }
 ```
 Método assíncrono pois precisa esperar o retorno do arquivo json. Ele passa o conteúdo do json para uma String que é convertida para um mapa com o método da classe externa. SetState atualiza o aplicativo e o elemento para garantir que ele seja carregado. Isso é feito igualmente para todos os arquivos json, com as diferenças estando nas classes externas e seus métodos para conversão.
+
+## 4.3. Import do arquivo com as classes que realizam a conversão do json
+
+## 4.4 Páginas que utilizam o json transformadas em 'StatefulWidget' para atualizá-las com o carregamento do json
+```dart
+class BelaFeraSobre extends StatefulWidget {
+  const BelaFeraSobre({super.key});
+
+  @override
+  BelaFera createState() => BelaFera();
+}
+
+class BelaFera extends State<BelaFeraSobre>{
+[...]
+  @override
+   initState()  {
+    super.initState();
+       elencoJson();
+        linksJson();
+        sobreFilmeJson();
+    }
+[...]
+}
+```
