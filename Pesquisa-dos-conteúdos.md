@@ -24,16 +24,15 @@
 <p> Uma versão inacabada de A Bela e a Fera estreou no Festival de cinema de Nova York em 29 de setembro de 1991, antes de seu amplo lançamento em 22 de novembro de 1991. No Brasil o lançamento ocorreu no dia 13 de dezembro de 1991.
 
 <h3>Elenco/Personagens:</h3>
-<p> - Bela: Uma jovem livre, inteligente e que anseia por aventura. Ela se recusa a se casar com o arrogante Gaston e se voluntaria a ficar no castelo no lugar de seu pai, acabando por se apaixonar pela Fera. 
-<p> - Fera: Um príncipe que foi amaldiçoado por sua falta de compaixão, transformado em uma criatura assustadora. Ele aprende a ser gentil com Bela e a encontrar sua beleza interior, quebrando o feitiço e voltando à sua forma humana.
-<p> - Gaston: O arrogante e narcisista caçador da aldeia que quer se casar com Bela e se torna o principal antagonista.
-<p> - Maurice: O inventor e pai de Bela, que se perde e é feito prisioneiro da Fera no castelo. 
-<p> - LeFou: Atrapalhado ajudante de Gaston, e servo, assim como o antagonista secundário em A Bela e a Fera. 
-<p> - Lumière: O candelabro.
-<p> - Horloge: O mordomo, transformado em um relógio.
-<p> - Madame Samovar: A chaleira falante e mãe de Zip.
-<p> - Zip: Filho da Madame Samovar
-
+<p> - Bela
+<p> - Fera
+<p> - Gaston
+<p> - Maurice
+<p> - LeFou
+<p> - Lumière
+<p> - Horloge
+<p> - Madame Samovar
+<p> - Zip
 <h3>Galeria de imagens:</h3>
 
 ![bela_e_a_feraaa_capa](https://github.com/user-attachments/assets/0b51b688-89f8-4deb-a21b-ee75c9a1f1e8)
