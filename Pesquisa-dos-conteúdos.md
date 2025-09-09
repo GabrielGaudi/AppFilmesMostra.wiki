@@ -169,3 +169,45 @@
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/136bc471-3914-49a7-ad8c-0104c7288350" />
 </p>
 
+## Estômago
+
+<h3>Sinopse</h3>
+<p>
+Raimundo Nonato decidiu se mudar para a cidade grande na esperança de ter uma vida melhor. Ele trabalha como faxineiro em um bar e descobre que seu talento é mesmo na cozinha. Raimundo faz do local um sucesso e acaba sendo contratado para trabalhar em um restaurante italiano da região como assistente de cozinheiro. A cozinha italiana é uma grande descoberta para Raimundo, que agora tem uma casa, roupas melhores, relacionamentos sociais e um amor, a prostituta Íria.</p>
+
+<h3>Gênero</h3>
+<p>Drama</p>
+
+<h3>Direção</h3>
+<p>Marcos Jorge, diretor do segundo filme também.</p>
+
+<h3>Empresa/Estúdio</h3>
+<p>Paris Filmes.</p>
+
+<h3>Dados de lançamento</h3>
+<p>11/04/2008</p>
+
+<h3>Elenco/Personagens</h3>
+<p>
+    - Raimundo Nonato,
+<p>  - Íria,
+<p> -  Giovani,
+ <p> - Bujiú,
+<p> - Zulmiro,
+<p> - Etcétera,
+<p> - Valtão,
+
+<h3>Galeria de imagens</h3>
+<p>
+<img width="800" height="563" alt="image" src="https://github.com/user-attachments/assets/6dcf346b-d3ea-4769-9421-c416a0c35d6c" />
+
+</p>
+<p>
+<img width="620" height="465" alt="image" src="https://github.com/user-attachments/assets/c7ade405-ec35-40c0-9545-fd59e4b15777" />
+
+</p>
+<p>
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/164bd319-3dc2-4403-90d1-26282f97885f" />
+
+</p>
+
