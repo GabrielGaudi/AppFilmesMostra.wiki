@@ -159,7 +159,7 @@ Botão na barra fixa superior para voltar à página anterior.
 ### GridView.builder: 
 Organiza as imagens e o texto do elenco do filme com uma grade. Recebe uma lista com os elementos contidos, a quantidade de elementos por linha e o espaçamento entre eles.
 ```dart
-  GridView.builder(
+GridView.builder(
 
                 primary: false,
                 scrollDirection: Axis.vertical,
