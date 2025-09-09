@@ -166,37 +166,62 @@ Declara as strings que serão usadas no app no texto e links de imagem como late
 O método 'pegarJson' atribui o valor correspondente a uma chave do json para cada variável em um elemento da lista. O mesmo processo acontece na classe Sobre.
 <br>
 ```dart
-class Links{
+class Sobre{
+  late String sinopse;
+  late String genero;
+  late String diretor1;
+  late String diretor2;
+  late String empresa;
+  late String lancamento;
   late Uri trailer;
   late Uri site;
   late Uri social;
 
-  Links(){
-    trailer = Uri();
-    site = Uri();
-    social = Uri();
-  }
+  Sobre(){
+  sinopse = "";
+  genero = "";
+  diretor1 = "";
+  diretor2 = "";
+  empresa = "";
+  lancamento = "";
+  trailer = Uri();
+  site = Uri();
+  social = Uri();
+}
 
-  Links.criar(this.trailer, this.site, this.social);
+  Sobre.criar(this.sinopse, this.genero, this.diretor1, this.diretor2, this.empresa, this.lancamento);
 
-  Links.pegarJson(Map<String, dynamic> json)
-  : trailer = Links.urlConverter(json['Trailer']),
-  site = Links.urlConverter(json['Site']),
-  social = Links.urlConverter(json['Rede Social']);
+  Sobre.pegarJson(Map<String, dynamic> json)
+  : sinopse = json['Sinopse'] as String,
+  genero = json['Gênero'] as String,
+  diretor1 = json['Diretor1'] as String,
+  diretor2 = json['Diretor2'] as String,
+  empresa = json['Empresa/Studio'] as String,
+  lancamento = json['Dados de lançamento'] as String,
+  trailer = urlConverter(json['Trailer']),
+  site = urlConverter(json['Site']),
+  social = urlConverter(json['Rede Social']);
 
-    Map<String, dynamic> paraJson() =>{
+  Map<String, dynamic> paraJson() =>{
+    'Sinopse' : sinopse,
+    'Gênero' : genero,
+    'Diretor1' : diretor1,
+    'Diretor2' : diretor2,
+    'Empresa' : empresa,
+    'Lançamento' : lancamento,
     'Trailer': trailer,
     'Site': site,
     'Rede Social' : social
-  };
 
+  };
   static Uri urlConverter(String link){
     final convert = Uri.parse(link);
     return convert;
   }
 }
 ```
-Do mesmo jeito, esse método pega os valores pela sua chave no json, mas antes de atribuí-los, eles são convertidos em Uri no método 'UrlConverter' para serem usados como links na navegação externa.
+Do mesmo jeito, esse método pega os valores pela sua chave no json, mas antes de atribuí-los, converte os links em Uri no método 'UrlConverter' para serem usados como links na navegação externa. As outras informações são usadas como textos nos app.
+O atributo 'diretor2' é usado apenas para a página de 'A Bela e a Fera', ficando vazio nos outros filmes para que o método possa ser usado em todos igualmente.
 
 
 ### 4.2.2 Método que carrega o json no flutter
