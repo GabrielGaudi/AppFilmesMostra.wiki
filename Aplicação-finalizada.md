@@ -1,6 +1,5 @@
-# Vídeo mostrando o App
+# Vídeo mostrando o App (atualizado)
 
-https://github.com/user-attachments/assets/49221ffc-38e9-4d94-a39e-5745fb43c244
 
 
 
