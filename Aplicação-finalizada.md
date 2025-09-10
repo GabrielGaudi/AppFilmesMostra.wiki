@@ -1,7 +1,7 @@
 # Vídeo mostrando o App (atualizado)
 https://drive.google.com/drive/folders/1QDyDUNQjrrt8ThvN-CpDEUso_uXr_pWy?usp=drive_link
 
-[Arquivo no repositório](https://github.com/GabrielGaudi/AppFilmesMostra/blob/64da041c3e7cd34995069f309a8486680dd21475/mobile.mp4)
+[Arquivo no repositório, pois estava muito grande para a wiki](https://github.com/GabrielGaudi/AppFilmesMostra/blob/64da041c3e7cd34995069f309a8486680dd21475/mobile.mp4)
 
 # Página Inicial
 Apresenta um cartaz menor dos filmes, levando para as galerias de imagens. <br>
