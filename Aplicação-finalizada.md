@@ -1,6 +1,6 @@
 # Vídeo mostrando o App (atualizado)
 https://drive.google.com/drive/folders/1QDyDUNQjrrt8ThvN-CpDEUso_uXr_pWy?usp=drive_link
-
+(Arquivo também está presente no respositório)
 
 # Página Inicial
 Apresenta um cartaz menor dos filmes, levando para as galerias de imagens. <br>
